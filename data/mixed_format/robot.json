@@ -1,0 +1,92 @@
+[
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780370994886,
+    "event_type": "ROBOT_DOCK",
+    "description": "手术机器人对接完成",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780371453715,
+    "event_type": "ROBOT_TROCAR",
+    "description": "穿刺器置入成功",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780371865108,
+    "event_type": "ROBOT_INSTRUMENT",
+    "description": "器械臂部署完成",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780372296456,
+    "event_type": "ROBOT_VISION",
+    "description": "视觉系统标定完成",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780372691040,
+    "event_type": "ROBOT_CUT",
+    "description": "开始切割组织",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780373171918,
+    "event_type": "ROBOT_COAG",
+    "description": "电凝止血",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780373460017,
+    "event_type": "ROBOT_SUTURE",
+    "description": "缝合操作",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780374020730,
+    "event_type": "ROBOT_WRIST",
+    "description": "腕部微调",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ROBOT_001",
+    "device_type": "robot",
+    "timestamp": 1780374376281,
+    "event_type": "ROBOT_COMPLETE",
+    "description": "机器人手术操作完成",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  }
+]

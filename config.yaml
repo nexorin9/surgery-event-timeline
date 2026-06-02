@@ -1,0 +1,31 @@
+# 手术室多设备日志串联时间线系统 - 配置文件
+# 默认阈值配置
+
+# 冲突检测阈值
+thresholds:
+  causality_violation_minutes: 2   # 因果矛盾阈值：给药后血压未降等（分钟）
+  event_gap_minutes: 5            # 事件空白阈值：设备在预期活跃时段无记录（分钟）
+  time_overlap_seconds: 1        # 时间重叠阈值：同一设备重叠时间窗口（秒）
+  time_sequence_threshold_minutes: 5  # 时序跳步阈值：手术开始先于麻醉诱导等（分钟）
+
+# 模拟器参数
+simulator_params:
+  anesthesia_duration_minutes: 60        # 麻醉持续时间（分钟）
+  monitor_sampling_interval_seconds: 30  # 监护仪采样间隔（秒）
+  infusion_pump_events_per_hour: 12      # 输液泵每小时事件数
+  robot_operation_steps: 20             # 手术机器人操作步骤数
+  anomaly_injection_probability: 0.15    # 异常注入概率
+
+# 输出选项
+output_options:
+  show_raw_payload: false               # 是否显示原始负载数据
+  show_conflict_details: true            # 是否显示冲突详细信息
+  color_output: true                     # 是否启用彩色输出
+  export_format: "text"                  # 默认导出格式 (text/json/markdown)
+
+# 预期设备列表（用于设备失联检测）
+expected_devices:
+  - "anesthesia"       # 麻醉机
+  - "monitor"          # 监护仪
+  - "infusion_pump"    # 输液泵
+  - "robot"            # 手术机器人

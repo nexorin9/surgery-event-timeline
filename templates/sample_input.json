@@ -1,0 +1,51 @@
+[
+  {
+    "device_id": "ANESTHESIA_01",
+    "device_type": "ANESTHESIA",
+    "timestamp": 1704067200000,
+    "event_type": "INDUCTION",
+    "description": "麻醉诱导开始"
+  },
+  {
+    "device_id": "ANESTHESIA_01",
+    "device_type": "ANESTHESIA",
+    "timestamp": 1704067230000,
+    "event_type": "MAINTENANCE",
+    "description": "麻醉维持开始"
+  },
+  {
+    "device_id": "MONITOR_01",
+    "device_type": "MONITOR",
+    "timestamp": 1704067205000,
+    "event_type": "HR",
+    "description": "心率 75 bpm"
+  },
+  {
+    "device_id": "MONITOR_01",
+    "device_type": "MONITOR",
+    "timestamp": 1704067250000,
+    "event_type": "BP",
+    "description": "血压 120/80 mmHg"
+  },
+  {
+    "device_id": "INFUSION_PUMP_01",
+    "device_type": "INFUSION_PUMP",
+    "timestamp": 1704067210000,
+    "event_type": "RATE_SET",
+    "description": "滴速设定 50 ml/h"
+  },
+  {
+    "device_id": "ROBOT_01",
+    "device_type": "ROBOT",
+    "timestamp": 1704067260000,
+    "event_type": "ARM_INIT",
+    "description": "机械臂初始化完成"
+  },
+  {
+    "device_id": "ROBOT_01",
+    "device_type": "ROBOT",
+    "timestamp": 1704067290000,
+    "event_type": "INCISION_START",
+    "description": "切口开始"
+  }
+]

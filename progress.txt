@@ -1,0 +1,4 @@
+Task 17: PASSED - 报告导出功能（JSON+文本）- 实现完成，11个测试全部通过
+- JsonExporter 和 TextExporter 已实现
+- main.py 已集成 --export 参数支持 json/text/markdown
+- tests/test_export.py 全部测试通过

@@ -1,0 +1,4689 @@
+{
+  "anesthesia": [
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780370462940,
+      "event_type": "ANES_INDUCTION_START",
+      "description": "麻醉诱导开始",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780370598686,
+      "event_type": "ANES_INDUCTION_DRUG",
+      "description": "静脉推注丙泊酚 200mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780370747654,
+      "event_type": "ANES_INDUCTION_INTUBATE",
+      "description": "气管插管成功",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780370815731,
+      "event_type": "ANES_INDUCTION_VENTILATE",
+      "description": "机械通气开始",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780370879302,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780371264231,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780371608256,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780372064535,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780372420206,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780372778398,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780373368697,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780373954501,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780374451002,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780374785958,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780375246340,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780375724608,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780376224142,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780376676532,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780377191977,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780377572471,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780377943874,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780378289658,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780378749398,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780379337563,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780379783711,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780380288700,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780380636196,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780381057427,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780381448949,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780381975473,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780382385649,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780382826847,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780383417485,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780383924160,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780384396830,
+      "event_type": "ANES_MAINTENANCE_SEVO",
+      "description": "七氟烷维持 2.0%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780384790466,
+      "event_type": "ANES_MAINTENANCE_FENTANYL",
+      "description": "追加芬太尼 0.1mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780385245528,
+      "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+      "description": "追加罗库溴铵 50mg",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780385602732,
+      "event_type": "ANES_WAKEUP_STOP",
+      "description": "停止七氟烷吸入",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780385765092,
+      "event_type": "ANES_WAKEUP_EXTUBATE",
+      "description": "拔除气管导管",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780385926496,
+      "event_type": "ANES_WAKEUP_COMPLETE",
+      "description": "麻醉苏醒完成",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ANES_001",
+      "device_type": "anesthesia",
+      "timestamp": 1780370748654,
+      "event_type": "INJECTED_CONFLICT",
+      "description": "[冲突] 时间重叠事件",
+      "raw_payload": {
+        "conflict_type": "time_overlap",
+        "overlap_start": 1780370747654,
+        "overlap_end": 1780370807654
+      }
+    }
+  ],
+  "monitor": [
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370462940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:124/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 124,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370492940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:133/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 133,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370522940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:123/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 123,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370552940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:122/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 122,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370582940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:127/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 127,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370612940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:132/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 132,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370642940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:112/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 112,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370672940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:128/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 128,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370702940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:105/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 105,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370732940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:127/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 127,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370762940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:119/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 119,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370792940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:107/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 107,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370822940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:115/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 115,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370852940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:71 BP:108/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 71,
+        "systolic_bp": 108,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370882940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:119/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 119,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370912940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:110/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 110,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370942940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:119/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 119,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780370972940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:122/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 122,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371002940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:122/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 122,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371032940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:71 BP:123/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 71,
+        "systolic_bp": 123,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371062940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:115/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 115,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371092940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:121/81 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 121,
+        "diastolic_bp": 81,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371122940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:134/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 134,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371152940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:79 BP:114/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 79,
+        "systolic_bp": 114,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371182940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:114/81 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 114,
+        "diastolic_bp": 81,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371212940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:111/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 111,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371242940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:66 BP:108/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 66,
+        "systolic_bp": 108,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371272940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:133/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 133,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371302940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:79 BP:111/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 79,
+        "systolic_bp": 111,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371332940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:114/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 114,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371362940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:128/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 128,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371392940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:71 BP:105/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 71,
+        "systolic_bp": 105,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371422940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:114/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 114,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371452940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:125/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 125,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371482940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:125/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 125,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371512940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:107/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 107,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371542940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:116/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 116,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371572940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:105/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 105,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371602940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:121/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 121,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371632940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:124/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 124,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371662940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:111/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 111,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371692940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:123/81 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 123,
+        "diastolic_bp": 81,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371722940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:124/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 124,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371752940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:105/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 105,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371782940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:66 BP:120/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 66,
+        "systolic_bp": 120,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371812940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:107/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 107,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371842940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:128/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 128,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371872940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:111/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 111,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371902940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:119/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 119,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371932940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:115/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 115,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371962940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:126/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 126,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780371992940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:124/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 124,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372022940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:126/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 126,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372052940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:132/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 132,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372082940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:129/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 129,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372112940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:73 BP:120/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 73,
+        "systolic_bp": 120,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372142940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:109/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 109,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372172940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:114/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 114,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372202940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:120/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 120,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372232940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:66 BP:113/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 66,
+        "systolic_bp": 113,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372262940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:155/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 155,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372292940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:92 BP:164/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 92,
+        "systolic_bp": 164,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372322940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:136/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 136,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372352940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:87 BP:164/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 87,
+        "systolic_bp": 164,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372382940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:86 BP:138/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 86,
+        "systolic_bp": 138,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372412940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:91 BP:154/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 91,
+        "systolic_bp": 154,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372442940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:88 BP:151/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 88,
+        "systolic_bp": 151,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372472940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:157/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 157,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372502940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:137/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 137,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372532940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:75 BP:151/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 75,
+        "systolic_bp": 151,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372562940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:142/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 142,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372592940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:146/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 146,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372622940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:145/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 145,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372652940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:87 BP:144/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 87,
+        "systolic_bp": 144,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372682940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:97 BP:149/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 97,
+        "systolic_bp": 149,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372712940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:88 BP:163/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 88,
+        "systolic_bp": 163,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372742940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:163/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 163,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372772940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:141/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 141,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372802940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:89 BP:142/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 89,
+        "systolic_bp": 142,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372832940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:166/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 166,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372862940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:144/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 144,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372892940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:89 BP:149/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 89,
+        "systolic_bp": 149,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372922940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:149/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 149,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372952940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:87 BP:144/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 87,
+        "systolic_bp": 144,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780372982940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:161/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 161,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373012940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:95 BP:138/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 95,
+        "systolic_bp": 138,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373042940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:91 BP:155/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 91,
+        "systolic_bp": 155,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373072940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:131/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 131,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373102940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:163/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 163,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373132940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:149/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 149,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373162940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:75 BP:130/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 75,
+        "systolic_bp": 130,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373192940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:150/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 150,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373222940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:149/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 149,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373252940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:158/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 158,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373282940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:155/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 155,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373312940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:137/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 137,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373342940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:89 BP:146/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 89,
+        "systolic_bp": 146,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373372940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:91 BP:159/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 91,
+        "systolic_bp": 159,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373402940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:92 BP:142/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 92,
+        "systolic_bp": 142,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373432940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:132/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 132,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373462940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:140/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 140,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373492940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:158/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 158,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373522940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:132/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 132,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373552940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:141/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 141,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373582940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:90 BP:148/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 90,
+        "systolic_bp": 148,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373612940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:144/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 144,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373642940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:155/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 155,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373672940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:161/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 161,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373702940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:92 BP:138/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 92,
+        "systolic_bp": 138,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373732940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:165/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 165,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373762940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:86 BP:146/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 86,
+        "systolic_bp": 146,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373792940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:151/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 151,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373822940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:134/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 134,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373852940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:157/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 157,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373882940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:152/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 152,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373912940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:95 BP:136/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 95,
+        "systolic_bp": 136,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373942940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:93 BP:146/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 93,
+        "systolic_bp": 146,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780373972940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:96 BP:151/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 96,
+        "systolic_bp": 151,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374002940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:89 BP:159/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 89,
+        "systolic_bp": 159,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374032940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:90 BP:152/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 90,
+        "systolic_bp": 152,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374062940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:109/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 109,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374092940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:108/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 108,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374122940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:113/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 113,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374152940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:127/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 127,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374182940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:67 BP:129/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 67,
+        "systolic_bp": 129,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374212940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:134/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 134,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374242940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:73 BP:133/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 73,
+        "systolic_bp": 133,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374272940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:134/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 134,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374302940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:75 BP:121/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 75,
+        "systolic_bp": 121,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374332940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:115/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 115,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374362940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:127/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 127,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374392940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:79 BP:121/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 79,
+        "systolic_bp": 121,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374422940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:67 BP:129/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 67,
+        "systolic_bp": 129,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374452940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:106/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 106,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374482940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:123/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 123,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374512940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:125/81 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 125,
+        "diastolic_bp": 81,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374542940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:105/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 105,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374572940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:120/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 120,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374602940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:71 BP:106/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 71,
+        "systolic_bp": 106,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374632940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:109/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 109,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374662940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:67 BP:133/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 67,
+        "systolic_bp": 133,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374692940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:123/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 123,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374722940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:109/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 109,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374752940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:66 BP:116/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 66,
+        "systolic_bp": 116,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374782940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:110/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 110,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374812940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:113/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 113,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374842940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:121/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 121,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374872940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:117/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 117,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374902940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:129/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 129,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374932940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:131/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 131,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374962940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:130/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 130,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780374992940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:133/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 133,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375022940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:133/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 133,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375052940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:115/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 115,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375082940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:124/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 124,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375112940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:110/81 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 110,
+        "diastolic_bp": 81,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375142940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:114/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 114,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375172940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:71 BP:109/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 71,
+        "systolic_bp": 109,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375202940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:125/81 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 125,
+        "diastolic_bp": 81,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375232940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:67 BP:112/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 67,
+        "systolic_bp": 112,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375262940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:116/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 116,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375292940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:135/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 135,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375322940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:117/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 117,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375352940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:71 BP:115/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 71,
+        "systolic_bp": 115,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375382940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:114/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 114,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375412940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:132/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 132,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375442940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:134/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 134,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375472940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:106/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 106,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375502940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:111/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 111,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375532940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:124/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 124,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375562940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:73 BP:119/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 73,
+        "systolic_bp": 119,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375592940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:115/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 115,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375622940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:131/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 131,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375652940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:123/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 123,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375682940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:108/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 108,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375712940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:131/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 131,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375742940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:135/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 135,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375772940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:75 BP:134/82 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 75,
+        "systolic_bp": 134,
+        "diastolic_bp": 82,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375802940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:106/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 106,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375832940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:81 BP:128/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 81,
+        "systolic_bp": 128,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375862940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:71 BP:124/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 71,
+        "systolic_bp": 124,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375892940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:119/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 119,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375922940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:131/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 131,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375952940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:128/70 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 128,
+        "diastolic_bp": 70,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780375982940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:134/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 134,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376012940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:66 BP:114/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 66,
+        "systolic_bp": 114,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376042940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:73 BP:131/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 73,
+        "systolic_bp": 131,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376072940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:124/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 124,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376102940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:113/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 113,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376132940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:124/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 124,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376162940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:112/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 112,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376192940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:115/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 115,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376222940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:116/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 116,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376252940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:73 BP:132/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 73,
+        "systolic_bp": 132,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376282940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:109/80 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 109,
+        "diastolic_bp": 80,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376312940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:74 BP:117/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 74,
+        "systolic_bp": 117,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376342940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:134/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 134,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376372940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:130/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 130,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376402940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:120/86 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 120,
+        "diastolic_bp": 86,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376432940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:134/83 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 134,
+        "diastolic_bp": 83,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.4
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376462940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:119/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 119,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376492940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:79 BP:119/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 79,
+        "systolic_bp": 119,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376522940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:132/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 132,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376552940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:111/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 111,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376582940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:128/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 128,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376612940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:129/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 129,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376642940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:105/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 105,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376672940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:113/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 113,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376702940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:75 BP:126/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 75,
+        "systolic_bp": 126,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376732940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:112/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 112,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376762940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:77 BP:113/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 77,
+        "systolic_bp": 113,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376792940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:79 BP:125/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 79,
+        "systolic_bp": 125,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376822940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:108/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 108,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376852940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:120/74 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 120,
+        "diastolic_bp": 74,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376882940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:68 BP:115/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 68,
+        "systolic_bp": 115,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376912940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:114/72 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 114,
+        "diastolic_bp": 72,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376942940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:80 BP:111/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 80,
+        "systolic_bp": 111,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780376972940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:67 BP:108/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 67,
+        "systolic_bp": 108,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377002940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:66 BP:134/85 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 66,
+        "systolic_bp": 134,
+        "diastolic_bp": 85,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377032940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:130/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 130,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377062940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:73 BP:131/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 73,
+        "systolic_bp": 131,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377092940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:76 BP:109/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 76,
+        "systolic_bp": 109,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377122940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:128/75 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 128,
+        "diastolic_bp": 75,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377152940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:119/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 119,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377182940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:84 BP:123/84 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 84,
+        "systolic_bp": 123,
+        "diastolic_bp": 84,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377212940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:79 BP:116/78 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 79,
+        "systolic_bp": 116,
+        "diastolic_bp": 78,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.6
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377242940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:119/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 119,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377272940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:109/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 109,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 37.2
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377302940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:134/73 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 134,
+        "diastolic_bp": 73,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377332940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:83 BP:108/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 83,
+        "systolic_bp": 108,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.0
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377362940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:75 BP:126/89 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 75,
+        "systolic_bp": 126,
+        "diastolic_bp": 89,
+        "spo2": 98,
+        "respiration_rate": 17,
+        "temperature": 36.8
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377392940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:127/87 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 127,
+        "diastolic_bp": 87,
+        "spo2": 98,
+        "respiration_rate": 15,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377422940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:65 BP:108/77 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 65,
+        "systolic_bp": 108,
+        "diastolic_bp": 77,
+        "spo2": 98,
+        "respiration_rate": 19,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377452940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:70 BP:124/88 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 70,
+        "systolic_bp": 124,
+        "diastolic_bp": 88,
+        "spo2": 98,
+        "respiration_rate": 14,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377482940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:72 BP:129/76 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 72,
+        "systolic_bp": 129,
+        "diastolic_bp": 76,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.7
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377512940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:78 BP:133/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 78,
+        "systolic_bp": 133,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 13,
+        "temperature": 37.3
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377542940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:113/90 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 113,
+        "diastolic_bp": 90,
+        "spo2": 98,
+        "respiration_rate": 16,
+        "temperature": 36.9
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377572940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:82 BP:118/79 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 82,
+        "systolic_bp": 118,
+        "diastolic_bp": 79,
+        "spo2": 98,
+        "respiration_rate": 20,
+        "temperature": 36.5
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377602940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:69 BP:132/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 69,
+        "systolic_bp": 132,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 18,
+        "temperature": 37.1
+      }
+    },
+    {
+      "device_id": "MON_001",
+      "device_type": "monitor",
+      "timestamp": 1780377632940,
+      "event_type": "VITAL_SIGNS",
+      "description": "HR:85 BP:108/71 SpO2:98%",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "heart_rate": 85,
+        "systolic_bp": 108,
+        "diastolic_bp": 71,
+        "spo2": 98,
+        "respiration_rate": 12,
+        "temperature": 36.8
+      }
+    }
+  ],
+  "infusion_pump": [
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780370462940,
+      "event_type": "INFUS_START",
+      "description": "输液泵启动 设定速率:50mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 50,
+        "actual_rate": 50,
+        "volume_remaining": 500
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780370522940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:46mL/h 实际:46mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 46,
+        "actual_rate": 46,
+        "volume_remaining": 495
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780370822940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:45mL/h 实际:46mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 45,
+        "actual_rate": 46,
+        "volume_remaining": 490
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780371122940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:52mL/h 实际:50mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 52,
+        "actual_rate": 50,
+        "volume_remaining": 485
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780371422940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:46mL/h 实际:48mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 46,
+        "actual_rate": 48,
+        "volume_remaining": 480
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780371722940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:48mL/h 实际:50mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 48,
+        "actual_rate": 50,
+        "volume_remaining": 475
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780372022940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:52mL/h 实际:52mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 52,
+        "actual_rate": 52,
+        "volume_remaining": 470
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780372322940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:54mL/h 实际:55mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 54,
+        "actual_rate": 55,
+        "volume_remaining": 465
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780372622940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:47mL/h 实际:49mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 47,
+        "actual_rate": 49,
+        "volume_remaining": 460
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780372922940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:49mL/h 实际:49mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 49,
+        "actual_rate": 49,
+        "volume_remaining": 455
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780373222940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:46mL/h 实际:49mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 46,
+        "actual_rate": 49,
+        "volume_remaining": 450
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780373522940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:50mL/h 实际:51mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 50,
+        "actual_rate": 51,
+        "volume_remaining": 445
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780373822940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:53mL/h 实际:53mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 53,
+        "actual_rate": 53,
+        "volume_remaining": 440
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780374122940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:53mL/h 实际:51mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 53,
+        "actual_rate": 51,
+        "volume_remaining": 435
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780374422940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:55mL/h 实际:57mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 55,
+        "actual_rate": 57,
+        "volume_remaining": 430
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780374722940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:54mL/h 实际:54mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 54,
+        "actual_rate": 54,
+        "volume_remaining": 425
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780375022940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:48mL/h 实际:51mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 48,
+        "actual_rate": 51,
+        "volume_remaining": 420
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780375322940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:54mL/h 实际:57mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 54,
+        "actual_rate": 57,
+        "volume_remaining": 415
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780375622940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:47mL/h 实际:49mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 47,
+        "actual_rate": 49,
+        "volume_remaining": 410
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780375922940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:45mL/h 实际:47mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 45,
+        "actual_rate": 47,
+        "volume_remaining": 405
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780376222940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:45mL/h 实际:44mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 45,
+        "actual_rate": 44,
+        "volume_remaining": 400
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780376522940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:55mL/h 实际:58mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 55,
+        "actual_rate": 58,
+        "volume_remaining": 395
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780376822940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:46mL/h 实际:43mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 46,
+        "actual_rate": 43,
+        "volume_remaining": 390
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780377122940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:49mL/h 实际:47mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 49,
+        "actual_rate": 47,
+        "volume_remaining": 385
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780377422940,
+      "event_type": "INFUS_RATE",
+      "description": "输液速率 设定:48mL/h 实际:46mL/h",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "set_rate": 48,
+        "actual_rate": 46,
+        "volume_remaining": 380
+      }
+    },
+    {
+      "device_id": "INFUS_001",
+      "device_type": "infusion_pump",
+      "timestamp": 1780377722940,
+      "event_type": "INFUS_END",
+      "description": "输液泵结束",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940",
+        "total_volume": 500,
+        "duration": 120
+      }
+    }
+  ],
+  "robot": [
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780371062940,
+      "event_type": "ROBOT_DOCK",
+      "description": "手术机器人对接完成",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780371523589,
+      "event_type": "ROBOT_TROCAR",
+      "description": "穿刺器置入成功",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780372043537,
+      "event_type": "ROBOT_INSTRUMENT",
+      "description": "器械臂部署完成",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780372261068,
+      "event_type": "ROBOT_VISION",
+      "description": "视觉系统标定完成",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780372465180,
+      "event_type": "ROBOT_CUT",
+      "description": "开始切割组织",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780372661160,
+      "event_type": "ROBOT_COAG",
+      "description": "电凝止血",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780373126049,
+      "event_type": "ROBOT_SUTURE",
+      "description": "缝合操作",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780373577904,
+      "event_type": "ROBOT_WRIST",
+      "description": "腕部微调",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    },
+    {
+      "device_id": "ROBOT_001",
+      "device_type": "robot",
+      "timestamp": 1780373878325,
+      "event_type": "ROBOT_COMPLETE",
+      "description": "机器人手术操作完成",
+      "raw_payload": {
+        "surgery_id": "surgery_1780370462940"
+      }
+    }
+  ]
+}

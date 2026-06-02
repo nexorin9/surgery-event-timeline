@@ -1,0 +1,222 @@
+[
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780370394886,
+    "event_type": "ANES_INDUCTION_START",
+    "description": "麻醉诱导开始",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780370543750,
+    "event_type": "ANES_INDUCTION_DRUG",
+    "description": "静脉推注丙泊酚 200mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780370682112,
+    "event_type": "ANES_INDUCTION_INTUBATE",
+    "description": "气管插管成功",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780370801302,
+    "event_type": "ANES_INDUCTION_VENTILATE",
+    "description": "机械通气开始",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780370941941,
+    "event_type": "ANES_MAINTENANCE_SEVO",
+    "description": "七氟烷维持 2.0%",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780371329768,
+    "event_type": "ANES_MAINTENANCE_FENTANYL",
+    "description": "追加芬太尼 0.1mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780371897011,
+    "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+    "description": "追加罗库溴铵 50mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780372350757,
+    "event_type": "ANES_MAINTENANCE_SEVO",
+    "description": "七氟烷维持 2.0%",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780372886172,
+    "event_type": "ANES_MAINTENANCE_FENTANYL",
+    "description": "追加芬太尼 0.1mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780373430686,
+    "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+    "description": "追加罗库溴铵 50mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780373832041,
+    "event_type": "ANES_MAINTENANCE_SEVO",
+    "description": "七氟烷维持 2.0%",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780374225701,
+    "event_type": "ANES_MAINTENANCE_FENTANYL",
+    "description": "追加芬太尼 0.1mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780374755111,
+    "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+    "description": "追加罗库溴铵 50mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780375349438,
+    "event_type": "ANES_MAINTENANCE_SEVO",
+    "description": "七氟烷维持 2.0%",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780375742281,
+    "event_type": "ANES_MAINTENANCE_FENTANYL",
+    "description": "追加芬太尼 0.1mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780376051291,
+    "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+    "description": "追加罗库溴铵 50mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780376353987,
+    "event_type": "ANES_MAINTENANCE_SEVO",
+    "description": "七氟烷维持 2.0%",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780376766565,
+    "event_type": "ANES_MAINTENANCE_FENTANYL",
+    "description": "追加芬太尼 0.1mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780377069428,
+    "event_type": "ANES_MAINTENANCE_ROCURONIUM",
+    "description": "追加罗库溴铵 50mg",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780377574115,
+    "event_type": "ANES_WAKEUP_STOP",
+    "description": "停止七氟烷吸入",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780377853954,
+    "event_type": "ANES_WAKEUP_EXTUBATE",
+    "description": "拔除气管导管",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  },
+  {
+    "device_id": "ANES_001",
+    "device_type": "anesthesia",
+    "timestamp": 1780378021394,
+    "event_type": "ANES_WAKEUP_COMPLETE",
+    "description": "麻醉苏醒完成",
+    "raw_payload": {
+      "surgery_id": "surgery_1780370394886"
+    }
+  }
+]
